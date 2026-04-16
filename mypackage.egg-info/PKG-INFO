@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 0.1
+Summary: A package that contains a function to return the top n items from a list in descending order
+Home-page: https://github.com/sp8cecloud/mypackage
+Author: Paul V. Inima
+Author-email: paulvugasu@gmail.com
+License: MIT
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
